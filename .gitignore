@@ -1,0 +1,9 @@
+*.class
+*.tsv
+*.txt
+*.out
+*.log
+*.o
+*.py
+controllaProgetto.py
+grafi
